@@ -3,8 +3,8 @@
   "run_id": "50044551186",
   "ram_total_bytes": 8584425472,
   "disk_total_bytes": 160939618304,
-  "cpu_load_percent": 3,
-  "ram_free_bytes": 6275465216,
+  "cpu_load_percent": 5,
+  "ram_free_bytes": 6276902912,
   "cpu_count": 2,
-  "metrics_at": "2026-12-17T12:26:26.2245070Z"
+  "metrics_at": "2026-12-17T12:26:58.6945863Z"
 }
